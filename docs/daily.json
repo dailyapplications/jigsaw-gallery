@@ -1,9 +1,5 @@
 {
   "days": {
-    "2026-11-16": {
-      "category": "colour",
-      "id": "commons-141171090"
-    },
     "2026-11-17": {
       "category": "kids",
       "id": "original-safari-rainbow"
@@ -179,6 +175,10 @@
     "2026-12-30": {
       "category": "colour",
       "id": "commons-35566767"
+    },
+    "2026-12-31": {
+      "category": "colour",
+      "id": "cleveland-131820"
     }
   }
 }
