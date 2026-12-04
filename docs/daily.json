@@ -1,13 +1,5 @@
 {
   "days": {
-    "2026-11-18": {
-      "category": "kids",
-      "id": "original-reef-party"
-    },
-    "2026-11-19": {
-      "category": "ukiyoe",
-      "id": "met-54305"
-    },
     "2026-11-20": {
       "category": "colour",
       "id": "cleveland-107057"
@@ -179,6 +171,14 @@
     "2027-01-01": {
       "category": "colour",
       "id": "cleveland-146201"
+    },
+    "2027-01-02": {
+      "category": "wildlife",
+      "id": "commons-193292258"
+    },
+    "2027-01-03": {
+      "category": "impressionism",
+      "id": "cleveland-125234"
     }
   }
 }
