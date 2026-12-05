@@ -1,9 +1,5 @@
 {
   "days": {
-    "2026-11-20": {
-      "category": "colour",
-      "id": "cleveland-107057"
-    },
     "2026-11-21": {
       "category": "birds",
       "id": "commons-176373909"
@@ -179,6 +175,10 @@
     "2027-01-03": {
       "category": "impressionism",
       "id": "cleveland-125234"
+    },
+    "2027-01-04": {
+      "category": "colour",
+      "id": "commons-141171090"
     }
   }
 }
