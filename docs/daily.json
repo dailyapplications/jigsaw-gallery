@@ -1,9 +1,5 @@
 {
   "days": {
-    "2026-11-21": {
-      "category": "birds",
-      "id": "commons-176373909"
-    },
     "2026-11-22": {
       "category": "colour",
       "id": "cleveland-314501"
@@ -179,6 +175,10 @@
     "2027-01-04": {
       "category": "colour",
       "id": "commons-141171090"
+    },
+    "2027-01-05": {
+      "category": "kids",
+      "id": "original-safari-rainbow"
     }
   }
 }
