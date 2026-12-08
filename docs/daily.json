@@ -1,9 +1,5 @@
 {
   "days": {
-    "2026-11-23": {
-      "category": "wildlife",
-      "id": "commons-114034519"
-    },
     "2026-11-24": {
       "category": "birds",
       "id": "commons-158482823"
@@ -179,6 +175,10 @@
     "2027-01-06": {
       "category": "seaside",
       "id": "commons-146957190"
+    },
+    "2027-01-07": {
+      "category": "cities",
+      "id": "commons-26955009"
     }
   }
 }
