@@ -1,9 +1,5 @@
 {
   "days": {
-    "2026-11-30": {
-      "category": "flowers",
-      "id": "commons-17253033"
-    },
     "2026-12-01": {
       "category": "kids",
       "id": "original-little-town"
@@ -179,6 +175,10 @@
     "2027-01-13": {
       "category": "impressionism",
       "id": "met-437307"
+    },
+    "2027-01-14": {
+      "category": "architecture",
+      "id": "commons-149843911"
     }
   }
 }
