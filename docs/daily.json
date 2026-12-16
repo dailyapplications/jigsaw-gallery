@@ -1,9 +1,5 @@
 {
   "days": {
-    "2026-12-01": {
-      "category": "kids",
-      "id": "original-little-town"
-    },
     "2026-12-02": {
       "category": "forests",
       "id": "commons-159339014"
@@ -179,6 +175,10 @@
     "2027-01-14": {
       "category": "architecture",
       "id": "commons-149843911"
+    },
+    "2027-01-15": {
+      "category": "forests",
+      "id": "commons-168731500"
     }
   }
 }
