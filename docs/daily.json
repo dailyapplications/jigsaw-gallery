@@ -1,9 +1,5 @@
 {
   "days": {
-    "2026-12-02": {
-      "category": "forests",
-      "id": "commons-159339014"
-    },
     "2026-12-03": {
       "category": "masterpieces",
       "id": "met-437881"
@@ -179,6 +175,10 @@
     "2027-01-15": {
       "category": "forests",
       "id": "commons-168731500"
+    },
+    "2027-01-16": {
+      "category": "ukiyoe",
+      "id": "cleveland-111654"
     }
   }
 }
