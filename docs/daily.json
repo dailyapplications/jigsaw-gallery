@@ -1,9 +1,5 @@
 {
   "days": {
-    "2026-12-03": {
-      "category": "masterpieces",
-      "id": "met-437881"
-    },
     "2026-12-04": {
       "category": "seasons",
       "id": "commons-108347901"
@@ -179,6 +175,10 @@
     "2027-01-16": {
       "category": "ukiyoe",
       "id": "cleveland-111654"
+    },
+    "2027-01-17": {
+      "category": "masterpieces",
+      "id": "met-437880"
     }
   }
 }
