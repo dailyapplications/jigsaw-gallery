@@ -1,9 +1,5 @@
 {
   "days": {
-    "2026-12-05": {
-      "category": "colour",
-      "id": "cleveland-135180"
-    },
     "2026-12-06": {
       "category": "space",
       "id": "nasa-GSFC_20171208_Archive_e001518"
@@ -179,6 +175,10 @@
     "2027-01-18": {
       "category": "flowers",
       "id": "commons-17253033"
+    },
+    "2027-01-19": {
+      "category": "kids",
+      "id": "original-little-town"
     }
   }
 }
