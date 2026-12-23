@@ -1,9 +1,5 @@
 {
   "days": {
-    "2026-12-08": {
-      "category": "flowers",
-      "id": "commons-147989862"
-    },
     "2026-12-09": {
       "category": "kids",
       "id": "original-under-the-sea"
@@ -179,6 +175,10 @@
     "2027-01-21": {
       "category": "masterpieces",
       "id": "met-437881"
+    },
+    "2027-01-22": {
+      "category": "seasons",
+      "id": "commons-108347901"
     }
   }
 }
