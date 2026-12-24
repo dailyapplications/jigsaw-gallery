@@ -1,9 +1,5 @@
 {
   "days": {
-    "2026-12-09": {
-      "category": "kids",
-      "id": "original-under-the-sea"
-    },
     "2026-12-10": {
       "category": "flowers",
       "id": "commons-151551249"
@@ -179,6 +175,10 @@
     "2027-01-22": {
       "category": "seasons",
       "id": "commons-108347901"
+    },
+    "2027-01-23": {
+      "category": "colour",
+      "id": "cleveland-135180"
     }
   }
 }
