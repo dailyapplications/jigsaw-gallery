@@ -1,9 +1,5 @@
 {
   "days": {
-    "2026-12-10": {
-      "category": "flowers",
-      "id": "commons-151551249"
-    },
     "2026-12-11": {
       "category": "cities",
       "id": "commons-143198012"
@@ -179,6 +175,10 @@
     "2027-01-23": {
       "category": "colour",
       "id": "cleveland-135180"
+    },
+    "2027-01-24": {
+      "category": "space",
+      "id": "nasa-GSFC_20171208_Archive_e001518"
     }
   }
 }
