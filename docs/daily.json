@@ -1,9 +1,5 @@
 {
   "days": {
-    "2026-12-11": {
-      "category": "cities",
-      "id": "commons-143198012"
-    },
     "2026-12-12": {
       "category": "mountains",
       "id": "commons-147562328"
@@ -179,6 +175,10 @@
     "2027-01-24": {
       "category": "space",
       "id": "nasa-GSFC_20171208_Archive_e001518"
+    },
+    "2027-01-25": {
+      "category": "impressionism",
+      "id": "met-897321"
     }
   }
 }
