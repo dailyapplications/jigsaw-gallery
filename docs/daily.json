@@ -1,9 +1,5 @@
 {
   "days": {
-    "2026-12-17": {
-      "category": "flowers",
-      "id": "commons-157793055"
-    },
     "2026-12-18": {
       "category": "mountains",
       "id": "commons-120818047"
@@ -179,6 +175,10 @@
     "2027-01-30": {
       "category": "mountains",
       "id": "commons-147562328"
+    },
+    "2027-01-31": {
+      "category": "wildlife",
+      "id": "commons-180847548"
     }
   }
 }
